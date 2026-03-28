@@ -118,7 +118,7 @@ void insert_after(){
 
 void delete_first(){
     struct node *p;
-    
+
 }
 
 // void delete_first(){
